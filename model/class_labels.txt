@@ -1,0 +1,6 @@
+book
+bottle
+glasses
+notebook
+other_objects
+pen

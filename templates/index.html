@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Recognition System</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔍 Image Recognition System</h1>
+            <p>Upload an image and let AI identify objects in it</p>
+            <div class="nav-links">
+                <a href="/" class="active">📤 Upload Image</a>
+                <a href="http://localhost:5001" target="_blank">📷 Live Camera</a>
+            </div>
+        </header>
+
+        <main>
+            <div class="upload-section">
+                <div class="upload-area" id="uploadArea">
+                    <div class="upload-content">
+                        <img src="https://img.icons8.com/fluency/96/000000/upload-to-cloud.png"/>
+                        <h3>Drag & Drop or Click to Upload</h3>
+                        <p>Supported formats: JPG, PNG, JPEG, GIF, BMP (Max 16MB)</p>
+                    </div>
+                    <input type="file" id="fileInput" accept="image/*" hidden>
+                </div>
+            </div>
+
+            <div class="preview-section hidden" id="previewSection">
+                <div class="image-preview">
+                    <h3>Uploaded Image</h3>
+                    <img id="previewImage" src="" alt="Preview">
+                </div>
+
+                <div class="results-section">
+                    <h3>Recognition Results</h3>
+                    <div class="predictions" id="predictions">
+                        <!-- Predictions will be inserted here -->
+                    </div>
+
+                    <div class="confidence-bars" id="confidenceBars">
+                        <!-- Confidence bars will be inserted here -->
+                    </div>
+
+                    <div class="features" id="features">
+                        <!-- Image features will be inserted here -->
+                    </div>
+                </div>
+            </div>
+
+            <div class="loading hidden" id="loading">
+                <div class="spinner"></div>
+                <p>Analyzing image...</p>
+            </div>
+
+            <div class="error hidden" id="error">
+                <!-- Error messages will be shown here -->
+            </div>
+        </main>
+
+        <footer>
+            <p>Made with TensorFlow & Flask</p>
+            <p style="font-size: 0.8rem; margin-top: 10px; opacity: 0.7;">
+                📷 Camera mode runs on <a href="http://localhost:5001" style="color: white; text-decoration: underline;">port 5001</a>
+            </p>
+        </footer>
+    </div>
+
+    <script src="/static/js/main.js"></script>
+</body>
+</html>
